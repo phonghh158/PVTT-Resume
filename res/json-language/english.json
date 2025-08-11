@@ -1,0 +1,63 @@
+{
+    "information": {
+        "name": "Pham Vu Thao Trang",
+        "birth": "2003",
+        "address": "Ho Chi Minh City, Vietnam"
+    },
+    "cover_page": {
+        "click_here": "Click here",
+        "download_cv": "Download My CV"
+    },
+    "introduction": {
+        "greeting": "Hello!",
+        "summary": "My name is Thao Trang, a student majoring in Korean Studies, specializing in Culture and Society at the University of Social Sciences and Humanities – Vietnam National University, Ho Chi Minh City. I love words, enjoy writing, and have a passion for discovering the small wonders in everyday life. With a linguistic foundation and cultural perspective, I aim to spread inspiration and contribute value through each word and experience."
+    },
+    "education": {
+        "title": "EDUCATION",
+        "list": [
+            {
+                "time": "2018 - 2021",
+                "position": "High School Student – Specialized in Literature",
+                "school": "Quang Trung Specialized High School",
+                "description": "I love literature and have a passion for words – that’s why I chose to specialize in Literature. Three years in the specialized Literature class helped me refine my literary appreciation and develop my language skills – marking the first step toward pursuing my dreams in the future."
+            },
+            {
+                "time": "2021 - Present",
+                "position": "University Student – Korean Studies",
+                "school": "University of Social Sciences and Humanities – Vietnam National University, Ho Chi Minh City",
+                "description": "My university years have given me the opportunity to learn, read, and explore more deeply about the country, culture, and people of Korea. Through each page of books and academic experiences, I have realized that culture is not just knowledge, but a vibrant presence in every action, word, and emotion of people."
+            }
+        ]
+    },
+    "experience": {
+        "title": "EXPERIENCE",
+        "list": [
+            {
+                "time": "03/2025 - 06/2025",
+                "position": "Media Intern",
+                "company": "HANITA EDUCATION Co., Ltd.",
+                "description": "During my internship, I participated in multiple media campaigns for the company’s events. This job gave me chances to experience a professional working environment while also learning many life skills such as communication, time management, and teamwork."
+            }
+        ]
+    },
+    "certificate": {
+        "title": "CERTIFICATES",
+        "list": [
+            {
+                "time": "2023",
+                "name": "Microsoft Office Specialist (MOS)",
+                "score": "Score: 900+"
+            },
+            {
+                "time": "2025",
+                "name": "Test of Proficiency in Korean (TOPIK)",
+                "score": "Level: 5"
+            }
+        ]
+    },
+    "menu": {
+        "cover_page": "Cover Page",
+        "introduction": "Introduction",
+        "education_experience": "Education - Experience"
+    }
+}

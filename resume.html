@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/cover-page.css">
+    <link rel="stylesheet" href="css/wrapper.css">
+    <link rel="stylesheet" href="css/section.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- BOXICONS -->
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/animations.min.css' rel='stylesheet'>
+    
+    <title>Online Résumé</title>
+</head>
+<body>
+    <!-- Container -->
+    <div class="container" id="main-container">
+        <!-- Cover Page -->
+        <section class="cover-page" id="cover-page">
+            <div class="frame">
+                <div class="frame-corner top-left">
+                    <span class="frame-name" data-i18n="information.name">Phạm Vũ Thảo Trang</span>
+                </div>
+                <div class="frame-corner top-right">
+                    <i class='bx bxs-sparkles'></i>
+                    <i class='bx bxs-sparkles'></i>
+                    <i class='bx bxs-sparkles'></i>
+                </div>
+                <div class="frame-corner bottom-left">
+                    <i class='bx bxs-sparkles'></i>
+                    <i class='bx bxs-sparkles'></i>
+                    <i class='bx bxs-sparkles'></i>
+                </div>
+                <div class="frame-corner bottom-right">
+                    <a class="contact-item" id="number-phone" href="tel:+84787101917">
+                        <i class='bx bx-phone'></i> 
+                        <span>0787 101 917</span>
+                    </a>
+                    <a class="contact-item" id="email" href="mailto:phvtrang.forwork@gmail.com">
+                        <i class='bx bx-envelope'></i>
+                        <span>pvhtrang.forwork@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+
+            <a href="#introduction" class="click-arrow" id="click-arrow" onclick="activeMenuLink('menu-link-introduction')">
+                <img class="arrow-hand-draw" src="res/arrow-hand-draw.png" alt="">
+                <span data-i18n="cover_page.click_here">click here</span>
+            </a>
+
+            <a href="#introduction" class="resume-title" id="resume-title" onclick="activeMenuLink('menu-link-introduction')">RÉSUMÉ</a>
+
+            <a href="#" class="download-button">
+                <i class='bx bx-folder-down-arrow'></i> 
+                <span data-i18n="cover_page.download_cv">Download My CV</span>
+            </a>
+        </section>
+
+
+        <!-- Wrapper -->
+        <div class="wrapper">
+            <!-- Corner -->
+            <i class='bx bxs-sparkles-alt wrapper-corner top-right'></i>
+            <i class='bx bxs-sparkles-alt wrapper-corner bottom-left'></i> 
+
+
+            <!-- introduction Section -->
+            <section class="introduction" id="introduction">
+                <div class="personal-tag" id="personal-tag">
+                    <img class="personal-avatar" src="res/avatar.jpg" alt="my_avatar">
+                    <span class="personal-name" id="personal-name" data-i18n="information.name">Phạm Vũ Thảo Trang</span>
+                    <div class="personal-information" id="personal-information">
+                        <div class="personal-information-item" id="personal-birth">
+                            <i class='bx bxs-birthday-cake'></i> 
+                            <span id="personal-birth-text" data-i18n="information.birth">2003</span>
+                        </div>
+                        <div class="personal-information-item" id="personal-address">
+                            <i class='bx bxs-location-alt-2'></i>
+                            <span id="personal-address-text" data-i18n="information.address">TP. Hồ Chí Minh, Việt Nam</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary">
+                    <span class="greeting-text" id="greeting-text" data-i18n="introduction.greeting">Xin chào!</span>
+                    
+                    <span class="summary-text" id="summary-text" data-i18n="introduction.summary">
+                        Mình là Thảo Trang, sinh viên ngành Hàn Quốc học, chuyên ngành Văn hóa - Xã hội tại Trường Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc Gia Thành phố Hồ Chí Minh. 
+                        Mình yêu chữ nghĩa, thích viết lách và đam mê khám phá những điều nhỏ bé trong đời sống thường nhật. 
+                        Với nền tảng ngôn ngữ và góc nhìn văn hóa, mình mong muốn lan tỏa cảm hứng và đóng góp giá trị qua từng câu chữ và trải nghiệm.
+                    </span>
+                </div>
+            </section>
+
+
+            <section class="education-experience" id="education-experience">
+                <!-- Education Section -->
+                <div class="section-container" id="education-container">
+                    <div class="section-title">
+                        <span data-i18n="education.title">HỌC VẤN</span>
+                        <i class='bx bx-education'></i> 
+                    </div>
+                    
+                    <div class="education">
+                        <div class="education-detail">
+                            <span class="education-time" data-i18n="education.list.0.time">2018 - 2021</span>
+                            <div class="education-content">
+                                <span class="education-position" data-i18n="education.list.0.position">Học sinh - Chuyên Ngữ văn</span>
+                                <span class="education-school" data-i18n="education.list.0.school">Trường THPT Chuyên Quang Trung</span>
+                                <span class="education-description" data-i18n="education.list.0.description">
+                                    Mình yêu Văn học, thích con chữ - đó là lý do mà mình chọn Chuyên Ngữ văn. 
+                                    Ba năm học ở lớp Chuyên Ngữ văn giúp mình trau dồi khả năng cảm thụ văn học và phát triển năng lực ngôn ngữ - ấy là bước khởi đầu cho hành trình chinh phục ước mơ của mình trong tương lai.
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="education-detail">
+                            <span class="education-time" data-i18n="education.list.1.time">2021 - Hiện nay</span>
+                            <div class="education-content">
+                                <span class="education-position" data-i18n="education.list.1.position">Sinh viên - Ngành Hàn Quốc học</span>
+                                <span class="education-school" data-i18n="education.list.1.school">Đại học Khoa học Xã hội và Nhân văn - Đại học Quốc gia Thành phố Hồ Chí Minh</span>
+                                <span class="education-description" data-i18n="education.list.1.description">
+                                    Những năm đại học đã mang đến cho mình cơ hội được học, được đọc, được đào sâu hơn về đất nước, văn hóa và con người Hàn Quốc. 
+                                    Qua từng trang sách và trải nghiệm học thuật, mình nhận ra rằng văn hóa không chỉ là kiến thức, mà là sự sống động trong từng hành vi, lời nói và cảm xúc của con người.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience Section -->
+                <div class="section-container" id="experience-container">
+                    <div class="section-title">
+                        <span data-i18n="experience.title">KINH NGHIỆM</span>
+                        <i class='bx bx-briefcase-alt-2'></i> 
+                    </div>
+
+                    <div class="career">
+                        <div class="work-detail">
+                            <span class="working-time" data-i18n="experience.list.0.time">04/2025 - 07/2025</span>
+                            <div class="work-content">
+                                <span class="work-position" data-i18n="experience.list.0.position">Thực tập sinh</span>
+                                <span class="work-company" data-i18n="experience.list.0.company">Công ty TNHH MTV HANITA EDUCATION</span>
+                                <span class="work-description" data-i18n="experience.list.0.description">
+                                    Trong quá trình thực tập đã được thực hiện nhiều chiến dịch truyền thông cho các sự kiện của công ty. 
+                                    Công việc này cho mình cơ hội được tiếp xúc với môi trường làm việc chuyên nghiệp, 
+                                    đồng thời học thêm nhiều kỹ năng sống như cách giao tiếp, sắp xếp thời gian, phối hợp công việc với đồng nghiệp,...
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Section -->
+                <div class="section-container" id="certificate-container">
+                    <div class="section-title">
+                        <span data-i18n="certificate.title">CHỨNG CHỈ</span>
+                        <i class='bx bx-certification'></i>
+                    </div>
+
+                    <div class="certificates">
+                        <div class="certificate-detail">
+                            <span class="certificate-time" data-i18n="certificate.list.0.time">2023</span>
+                            <div class="certificate-content">
+                                <span class="certificate-name" data-i18n="certificate.list.0.name">Microsoft Office Specialist (MOS)</span>
+                                <span class="certificate-score" data-i18n="certificate.list.0.score">Score: 900+</span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-detail">
+                            <span class="certificate-time" data-i18n="certificate.list.1.time">2025</span>
+                            <div class="certificate-content">
+                                <span class="certificate-name" data-i18n="certificate.list.1.name">Test of Proficiency in Korean (TOPIK)</span>
+                                <span class="certificate-score" data-i18n="certificate.list.1.score">Level: 5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div> 
+
+        <!-- Navigation Bar -->
+        <nav class="wrapper-navbar" id="wrapper-navbar">
+            <ul class="menu" id="menu">
+                <a href="#cover-page" class="menu-link" id="menu-link-cover-page" onclick="activeMenuLink('menu-link-cover-page')">
+                    <div class="menu-icon">
+                        <i class='bx bx-file-heart ic-reg'></i> 
+                        <i class='bx bxs-file-heart ic-sol'></i> 
+                    </div>
+                    <span class="menu-name" data-i18n="menu.cover_page">Trang bìa</span>
+                </a>
+
+                <a href="#introduction" class="menu-link" id="menu-link-introduction" onclick="activeMenuLink('menu-link-introduction')">
+                    <div class="menu-icon">
+                        <i class='bx bx-user ic-reg'></i>
+                        <i class='bx bxs-user ic-sol'></i>
+                    </div>
+                    <span class="menu-name" data-i18n="menu.introduction">Giới thiệu</span>
+                </a>
+
+                <a href="#education-experience" class="menu-link" id="menu-link-education-experience" onclick="activeMenuLink('menu-link-education-experience')">
+                    <div class="menu-icon">
+                        <i class='bx bx-education ic-reg'></i>
+                        <i class='bx bxs-education ic-sol'></i>
+                    </div>
+                    <span class="menu-name" data-i18n="menu.education_experience">Học vấn - Kinh nghiệm</span>
+                </a>
+            </ul>
+
+            <!-- Corner -->
+            <i class='bx bxs-sparkles-alt corner top-left'></i>
+            <i class='bx bxs-sparkles-alt corner bottom-right'></i> 
+        </nav>
+
+        <!-- Settings -->
+        <div class="setting hidden" id="setting-language">
+            <div class="option-list" id="language-option-list">      
+                <div class="option active" id="vi" data-lang="vi" aria-label="Vietnamese" onclick="loadLanguage('vi')">
+                    <img class="option-image" src="res/flag/vietnamese.png" alt="vietnamese">
+                    <span class="option-name">vi</span>
+                </div>
+                <div class="option" id="en" data-lang="en" aria-label="English" onclick="loadLanguage('en')">
+                    <img class="option-image" src="res/flag/english.png" alt="english">
+                    <span class="option-name">en</span>
+                </div>
+                <div class="option" id="ko" data-lang="ko" aria-label="Korean" onclick="loadLanguage('ko')">
+                    <img class="option-image" src="res/flag/korean.png" alt="korean">
+                    <span class="option-name">kr</span>
+                </div>
+            </div>
+            <div class="option-button" id="show-language">
+                <i class='bx bx-translate'></i>
+            </div>
+
+            <!-- Corner -->
+            <i class='bx bxs-sparkles-alt corner top-right'></i>
+            <i class='bx bxs-sparkles-alt corner bottom-left'></i> 
+        </div>
+
+        <!-- Open Menu Button -->
+        <div class="open-menu-button hidden" id="open-menu-button">
+            <i class='bx bx-caret-down'></i>
+            <i class='bx bx-menu'></i>
+            <i class='bx bx-x'></i> 
+        </div>
+    </div>
+
+
+    <!-- Script Main -->
+    <script defer src="js/script.js"></script>
+</body>
+</html>

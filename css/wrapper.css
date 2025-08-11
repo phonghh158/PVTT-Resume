@@ -1,0 +1,852 @@
+/*=== Wrapper ===*/
+.wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: max-content;
+    min-height: 100%;
+    overflow-y: auto;
+
+    /* Ẩn scrollbar cho các trình duyệt phổ biến */
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary) transparent;
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar cho Chrome, Edge, Safari */
+.wrapper::-webkit-scrollbar {
+    width: 12px;
+}
+
+.wrapper::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 999px;
+}
+
+.wrapper::-webkit-scrollbar-thumb {
+    background-color: var(--color-primary);
+    border-radius: 999px;
+    border: 4px solid transparent;
+    background-clip: content-box;
+}
+
+.wrapper::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-primary-hover)
+}
+
+.wrapper .wrapper-corner {
+    position: fixed;
+    color: rgb(from var(--color-primary) r g b / .66);
+    transition: all .5s ease;
+    opacity: 0;
+    z-index: 999;
+}
+.wrapper .wrapper-corner.top-right {
+    font-size: 36px;
+    top: 24px;
+    right: 24px;
+}
+.wrapper .wrapper-corner.bottom-left {
+    font-size: 36px;
+    bottom: 24px;
+    left: 24px;
+}
+
+/* === Wrapper Navigation Bar === */
+.wrapper-navbar {
+    position: fixed;
+    display: flex;
+    flex-direction: row;
+    bottom: -72px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    height: max-content;
+    gap: 16px;
+    border-radius: 4px;
+    align-items: flex-end;
+    justify-content: flex-start;
+    opacity: 0;
+    transition: all .5s ease;
+    z-index: 998;
+}
+
+.wrapper-navbar.active {
+    bottom: 36px;
+    opacity: 1;
+}
+
+.wrapper-navbar ul {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: max-content;
+    height: 72px;
+    padding: 8px 32px;
+    gap: 32px;
+    border-radius: 4px;
+    border: var(--color-border);
+    background: var(--color-surface);
+    box-shadow: 0 2px 4px rgb(from var(--color-accent) r g b /.5);
+    align-items: center;
+    justify-content: center;
+    transition: all .5s ease;
+}
+
+.wrapper-navbar .corner {
+    position: absolute;
+    color: rgb(from var(--color-primary) r g b / .66);
+    transition: all .5s ease;
+    z-index: 999;
+}
+.wrapper-navbar .corner.top-left{
+    font-size: 36px;
+    top: -16px;
+    left: -16px;
+}
+.wrapper-navbar .corner.bottom-right {
+    font-size: 32px;
+    bottom: -14px;
+    right: -14px;
+}
+
+.menu-link {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: max-content;
+    height: 48px;
+    gap: 12px;
+    border-color: var(--color-accent);
+    align-items: center;
+    justify-content: flex-start;
+    transition: all .5s ease;
+}
+
+.menu-icon {
+    display: flex;
+    width: max-content;
+    height: max-content;
+    align-items: center;
+    justify-content: center;
+    transition: all .5s ease;
+}
+
+.menu-icon .ic-reg,
+.menu-icon .ic-sol {
+    position: relative;
+    display: flex;
+    width: max-content;
+    height: max-content;
+    transition: all .5s ease;
+}
+.menu-icon .ic-reg {
+    font-size: 24px;
+    color: var(--color-text);
+}
+.menu-icon .ic-sol {
+    font-size: 0;
+    color: var(--color-primary);
+}
+
+.menu-name {
+    position: relative;
+    display: flex;
+    width: max-content;
+    height: max-content;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+
+.menu-link:hover {
+    border-bottom: 1px solid var(--color-accent);
+}
+.menu-link:hover .menu-icon .ic-reg,
+.menu-link:hover .menu-icon .ic-sol,
+.menu-link:hover .menu-name {
+    color: var(--color-accent);
+}
+.menu-link:hover .menu-icon .ic-reg {
+    font-size: 0px;
+}
+.menu-link:hover .menu-icon .ic-sol {
+    font-size: 24px;
+}
+
+.menu-link.active {
+    padding: 16px;
+    gap: 12px;
+    border-radius: 999px;
+    border: none;
+    background-color: rgb(from var(--color-accent) r g b /.15);
+}
+.menu-link.active .menu-icon .ic-reg {
+    color: var(--color-accent);
+    font-size: 0;
+}
+.menu-link.active .menu-icon .ic-sol {
+    color: var(--color-accent);
+    font-size: 24px;
+}
+.menu-link.active .menu-name {
+    font-size: 18px;
+    color: var(--color-accent);
+}
+
+
+/* === Settings === */
+.setting {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    bottom: 36px;
+    right: 36px;
+    width: 72px;
+    height: 72px;
+    min-height: 72px;
+    gap: 0px;
+    border-radius: 4px;
+    border: var(--color-border);
+    align-items: center;
+    justify-content: flex-end;
+    transition: all .5s ease;
+    opacity: 1;
+    z-index: 997;
+}
+
+.setting.hidden {
+    bottom: -36px;
+    right: -36px;
+    opacity: 0;
+}
+
+.setting.active {
+    height: calc(72px + 3 * 48px + 2 * 16px + 2 * 12px + 16px);
+    gap: 16px;
+}
+
+.option-button {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: 72px;
+    height: 72px;
+    border-radius: 4px;
+    background: var(--color-surface);
+    box-shadow: 0 2px 4px rgb(from var(--color-accent) r g b /.5);
+    align-items: center;
+    justify-content: center;
+    transition: all .5s ease;
+}
+.option-button i {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+    color: var(--color-text);
+    border-color: var(--color-accent);
+    transition: all .5s ease;
+    cursor: pointer;
+}
+.option-button:hover i {
+    color: var(--color-accent);
+}
+
+.setting.active .option-button i {
+    color: var(--color-accent);
+    border-bottom: 1px solid var(--color-accent);
+}
+
+.option-list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 72px;
+    height: 0px;
+    gap: 12px;
+    border-radius: 4px;
+    border: var(--color-border);
+    background: var(--color-surface);
+    box-shadow: none;
+    align-items: center;
+    justify-content: flex-end;
+    transition: all .5s ease;
+}
+.setting.active .option-list {
+    height: calc(3 * 52px + 2 * 12px + 2 * 10px);
+    padding: 10px;
+    box-shadow: 0 2px 4px rgb(from var(--color-accent) r g b /.5);
+}
+
+.option-list .option {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 0px;
+    height: 0px;
+    gap: 6px;
+    border-color: transparent;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    transition: all .5s ease;
+    cursor: pointer;
+}
+.option-list .option:hover {
+    border-bottom: 1px solid var(--color-accent);
+}
+.option-list .option.active {
+    border-radius: 4px;
+    background-color: transparent;
+}
+.setting.active .option-list .option {
+    width: 52px;
+    height: 52px;
+}
+.setting.active .option-list .option.active {
+    border-radius: 4px;
+    border: none;
+    background-color: rgb(from var(--color-accent) r g b /.15);
+}
+
+.option-list .option .option-name {
+    width: max-content;
+    height: max-content;
+    font-size: 0px;
+    font-weight: 600;
+    line-height: 0px;
+    color: var(--color-text);
+    transition: all .5s ease;
+    opacity: 0;
+}
+.option-list .option:hover .option-name,
+.option-list .option.active .option-name {
+    color: var(--color-accent);
+}
+.setting.active .option-list .option .option-name {
+    font-size: 16px;
+    line-height: 16px;
+    opacity: 1;
+}
+
+.option-list .option .option-icon {
+    font-size: 0px;
+    color: var(--color-text);
+    transition: all .5s ease;
+    opacity: 0;
+}
+.option-list .option:hover .option-icon,
+.option-list .option.active .option-icon {
+    color: var(--color-accent);
+}
+.setting.active .option-list .option .option-icon {
+    font-size: 20px;
+    opacity: 1;
+}
+
+.option-list .option .option-image {
+    width: 0px;
+    height: 0px;
+    object-fit: cover;
+    object-position: center;
+    transition: all .5s ease;
+}
+.setting.active .option-list .option .option-image {
+    width: 24px;
+    height: 16px;
+}
+
+.setting .corner {
+    position: absolute;
+    color: rgb(from var(--color-primary) r g b / .66);
+    transition: all .5s ease;
+    z-index: 999;
+}
+.setting .corner.top-right{
+    font-size: 28px;
+    top: -12px;
+    right: -12px;
+}
+.setting .corner.bottom-left {
+    font-size: 24px;
+    bottom: -10px;
+    left: -10px;
+}
+
+
+/* === Open Menu Button === */
+.open-menu-button {
+    position: fixed;
+    display: flex;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%) rotate(180deg);
+    width: max-content;
+    height: max-content;
+    align-items: center;
+    justify-content: center;
+    transition: all .5s ease;
+    z-index: 996;
+}
+
+.open-menu-button.hidden {
+    bottom: -48px;
+}
+
+.open-menu-button i {
+    width: max-content;
+    height: max-content;
+    font-size: 32px;
+    color: var(--color-accent);
+    transition: all .5s ease;
+    cursor: pointer;
+}
+.open-menu-button:hover i {
+    color: var(--color-accent);
+}
+
+.open-menu-button .bx-caret-down {
+    font-size: 32px;
+}
+.open-menu-button .bx-menu {
+    font-size: 0px;
+}
+.open-menu-button .bx-x {
+    font-size: 0px;
+}
+
+.wrapper-navbar.active ~ .open-menu-button {
+    transform: translateX(-50%) rotate(0deg);
+}
+
+
+/* === Media Query === */
+/* === Tablet === */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .wrapper .wrapper-corner.top-right {
+        font-size: 24px;
+        top: 24px;
+        right: 24px;
+    }
+    .wrapper .wrapper-corner.bottom-left {
+        font-size: 24px;
+        bottom: 24px;
+        left: 24px;
+    }
+
+
+    /* === Wrapper Navigation Bar === */
+    .wrapper-navbar.active {
+        bottom: 32px;
+        gap: 8px;
+    }
+
+    .wrapper-navbar .corner.top-left,
+    .wrapper-navbar .corner.bottom-left {
+        font-size: 28px;
+        top: -12px;
+        left: -12px;
+    }
+    .wrapper-navbar .corner.bottom-right,
+    .wrapper-navbar .corner.top-right {
+        font-size: 24px;
+        bottom: -10px;
+        right: -10px;
+    }
+
+    .wrapper-navbar ul {
+        height: 48px;
+        padding: 8px 16px;
+        gap: 16px;
+    }
+
+    .menu-link {
+        height: 32px;
+        gap: 8px;
+    }
+    .menu-icon .ic-reg {
+        font-size: 16px;
+        color: var(--color-text);
+    }
+
+    .menu-name {
+        font-size: 14px;
+    }
+
+    .menu-link:hover .menu-icon .ic-sol {
+        font-size: 16px;
+    }
+
+    .menu-link.active {
+        padding: 16px;
+        gap: 8px;
+    }
+    .menu-link.active .menu-icon .ic-sol {
+        color: var(--color-accent);
+        font-size: 16px;
+    }
+    .menu-link.active .menu-name {
+        font-size: 14px;
+        color: var(--color-accent);
+    }
+
+
+    /* === Settings === */
+    .setting {
+        bottom: 88px;
+        right: 32px;
+        width: 48px;
+        height: 48px;
+        min-height: 48px;
+    }
+
+    .setting.hidden {
+        bottom: -32px;
+        right: -32px;
+        opacity: 0;
+    }
+
+    .setting.active {
+        height: calc(48px + 3 * 36px + 2 * 8px + 2 * 6px + 8px);
+        gap: 8px;
+    }
+
+    .option-button {
+        width: 48px;
+        height: 48px;
+    }
+    .option-button i {
+        width: 28px;
+        height: 32px;
+        font-size: 18px;
+    }
+
+    .option-list {
+        width: 48px;
+        height: 0px;
+        gap: 8px;
+    }
+    .setting.active .option-list {
+        height: calc(3 * 36px + 2 * 8px + 2 * 6px);
+        padding: 6px;
+    }
+
+    .option-list .option {
+        gap: 0px;
+    }
+    .setting.active .option-list .option.active {
+        gap: 4px;
+    }
+    .setting.active .option-list .option {
+        width: 32px;
+        height: 36px;
+    }
+    .setting.active .option-list .option.active {
+        width: 36px;
+        height: 36px;
+    }
+    .setting.active .option-list .option:hover {
+        gap: 4px;
+    }
+
+    .setting.active .option-list .option .option-name {
+        font-size: 0px;
+        line-height: 0px;
+        opacity: 1;
+    }
+    .setting.active .option-list .option:hover .option-name {
+        font-size: 10px;
+        line-height: 10px;
+    }
+    .setting.active .option-list .option.active .option-name {
+        font-size: 12px;
+        line-height: 12px;
+    }
+
+    .setting.active .option-list .option .option-icon {
+        font-size: 16px;
+    }
+    .setting.active .option-list .option .option-image {
+        width: 18px;
+        height: 12px;
+    }
+
+    .setting .corner.top-right{
+        font-size: 20px;
+        top: -8px;
+        right: -8px;
+    }
+    .setting .corner.bottom-left {
+        font-size: 16px;
+        bottom: -6px;
+        left: -6px;
+    }
+    
+    /* === Open Menu Button === */
+    .open-menu-button {
+        bottom: 32px;
+        left: calc(100% - 32px - 48px);
+        transform: none;
+        width: 48px;
+        height: 48px;
+        gap: 0;
+        border-radius: 4px;
+        border: var(--color-border);
+        background: rgb(from var(--color-surface) r g b / .88);
+        box-shadow: 0 2px 4px rgb(from var(--color-accent) r g b /.5);
+        opacity: 1;
+        cursor: pointer;
+        z-index: 997;
+    }
+
+    .open-menu-button i {
+        color: var(--color-text);
+    }
+    .open-menu-button:hover i {
+        color: var(--color-accent);
+    }
+
+    .open-menu-button .bx-caret-down {
+        font-size: 0px;
+    }
+    .open-menu-button .bx-menu {
+        font-size: 18px;
+    }
+    .open-menu-button .bx-x {
+        font-size: 0px;
+    }
+
+    .wrapper-navbar.active ~ .open-menu-button {
+        transform: none;
+        left: 32px;
+        background: var(--color-surface);
+    }
+    .wrapper-navbar.active ~ .setting {
+        bottom: 32px;
+        background: var(--color-surface);
+    }
+
+    .wrapper-navbar.active ~ .open-menu-button .bx-caret-down {
+        font-size: 0px;
+    }
+    .wrapper-navbar.active ~ .open-menu-button .bx-menu {
+        font-size: 0px;
+    }
+    .wrapper-navbar.active ~ .open-menu-button .bx-x {
+        font-size: 18px;
+    }
+}
+
+/* === Mobile === */
+@media (max-width: 767px) {
+    .wrapper .wrapper-corner.top-right {
+        font-size: 24px;
+        top: 16px;
+        right: 16px;
+    }
+    .wrapper .wrapper-corner.bottom-left {
+        font-size: 24px;
+        bottom: 16px;
+        left: 16px;
+    }
+
+    /* === Wrapper Navigation Bar === */
+    .wrapper-navbar.active {
+        bottom: 32px;
+        gap: 8px;
+    }
+
+    .wrapper-navbar .corner.top-left,
+    .wrapper-navbar .corner.bottom-left {
+        font-size: 28px;
+        top: -12px;
+        left: -12px;
+    }
+    .wrapper-navbar .corner.bottom-right,
+    .wrapper-navbar .corner.top-right {
+        font-size: 24px;
+        bottom: -10px;
+        right: -10px;
+    }
+
+    .wrapper-navbar ul {
+        height: 48px;
+        padding: 8px 16px;
+        gap: 16px;
+    }
+
+    .menu-link {
+        height: 32px;
+        gap: 8px;
+    }
+    .menu-icon .ic-reg {
+        font-size: 16px;
+        color: var(--color-text);
+    }
+
+    .menu-name {
+        font-size: 0px;
+    }
+
+    .menu-link:hover .menu-icon .ic-sol {
+        font-size: 16px;
+    }
+
+    .menu-link.active {
+        padding: 16px;
+        gap: 8px;
+    }
+    .menu-link.active .menu-icon .ic-sol {
+        color: var(--color-accent);
+        font-size: 16px;
+    }
+    .menu-link.active .menu-name {
+        font-size: 14px;
+        color: var(--color-accent);
+    }
+
+
+    /* === Settings === */
+    .setting {
+        bottom: 88px;
+        right: 32px;
+        width: 48px;
+        height: 48px;
+        min-height: 48px;
+    }
+    
+    .setting.hidden {
+        bottom: -32px;
+        right: -32px;
+        opacity: 0;
+    }
+
+    .setting.active {
+        height: calc(48px + 3 * 36px + 2 * 8px + 2 * 6px + 8px);
+        gap: 8px;
+    }
+
+    .option-button {
+        width: 48px;
+        height: 48px;
+        background: rgb(from var(--color-surface) r g b / .88);
+    }
+    .option-button i {
+        width: 28px;
+        height: 32px;
+        font-size: 18px;
+    }
+
+    .setting.active .option-button {
+        background: var(--color-surface);
+    }
+
+    .option-list {
+        width: 48px;
+        height: 0px;
+        gap: 8px;
+    }
+    .setting.active .option-list {
+        height: calc(3 * 36px + 2 * 8px + 2 * 6px);
+        padding: 6px;
+    }
+
+    .option-list .option {
+        gap: 0px;
+    }
+    .setting.active .option-list .option.active {
+        gap: 4px;
+    }
+    .setting.active .option-list .option {
+        width: 32px;
+        height: 36px;
+    }
+    .setting.active .option-list .option.active {
+        width: 36px;
+        height: 36px;
+    }
+    .setting.active .option-list .option:hover {
+        gap: 4px;
+    }
+
+    .setting.active .option-list .option .option-name {
+        font-size: 0px;
+        line-height: 0px;
+        opacity: 1;
+    }
+    .setting.active .option-list .option:hover .option-name {
+        font-size: 10px;
+        line-height: 10px;
+    }
+    .setting.active .option-list .option.active .option-name {
+        font-size: 12px;
+        line-height: 12px;
+    }
+
+    .setting.active .option-list .option .option-icon {
+        font-size: 16px;
+    }
+    .setting.active .option-list .option .option-image {
+        width: 18px;
+        height: 12px;
+    }
+
+    
+    /* === Open Menu Button === */
+    .open-menu-button {
+        bottom: 32px;
+        left: calc(100% - 32px - 48px);
+        transform: none;
+        width: 48px;
+        height: 48px;
+        gap: 0;
+        border-radius: 4px;
+        border: var(--color-border);
+        background: rgb(from var(--color-surface) r g b / .88);
+        box-shadow: 0 2px 4px rgb(from var(--color-accent) r g b /.5);
+        opacity: 1;
+        cursor: pointer;
+        z-index: 997;
+    }
+
+    .open-menu-button i {
+        color: var(--color-text);
+    }
+    .open-menu-button:hover i {
+        color: var(--color-accent);
+    }
+
+    .open-menu-button .bx-caret-down {
+        font-size: 0px;
+    }
+    .open-menu-button .bx-menu {
+        font-size: 18px;
+    }
+    .open-menu-button .bx-x {
+        font-size: 0px;
+    }
+
+    .wrapper-navbar.active ~ .open-menu-button {
+        transform: none;
+        left: 32px;
+        background: var(--color-surface);
+    }
+    .wrapper-navbar.active ~ .setting {
+        bottom: 32px;
+        background: var(--color-surface);
+    }
+
+    .wrapper-navbar.active ~ .open-menu-button .bx-caret-down {
+        font-size: 0px;
+    }
+    .wrapper-navbar.active ~ .open-menu-button .bx-menu {
+        font-size: 0px;
+    }
+    .wrapper-navbar.active ~ .open-menu-button .bx-x {
+        font-size: 18px;
+    }
+}
+
+

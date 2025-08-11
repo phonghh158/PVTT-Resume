@@ -1,0 +1,580 @@
+/* === Section === */
+section {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: max-content;
+    padding: 72px 108px;
+    gap: 72px;
+}
+
+section:nth-child(odd) {
+    background: linear-gradient(135deg, #f2f0eb 0%, #fbe5e5 33%, #f2f0eb 100%);
+}
+
+section:nth-child(even) {
+    background: linear-gradient(45deg, #f2f0eb 0%, #fbe5e5 50%, #f2f0eb 100%);
+}
+
+section .corner {
+    position: absolute;
+    color: rgb(from var(--color-primary) r g b / .66);
+    transition: all .5s ease;
+    z-index: 999;
+}
+
+/* === Section introduction === */
+section#introduction {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* === Personal Tag === */
+.personal-tag {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 360px;
+    height: max-content;
+    padding: 24px;
+    border-radius: 16px;
+    border: var(--color-border);
+    background-color: var(--color-surface);
+    box-shadow: 0 0px 16px rgb(from var(--color-accent) r g b /.5);
+    transition: all .5s ease;
+    cursor: default;
+}
+.personal-avatar {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    transition: all .5s ease;
+}
+
+.personal-name {
+    margin-top: 12px;
+    width: 100%;
+    height: max-content;
+    font-family: var(--font-text);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+
+.personal-information {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: max-content;
+    margin-top: 16px;
+    gap: 8px;
+    transition: all .5s ease;
+}
+
+.personal-information .personal-information-item {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: max-content;
+    height: max-content;
+    gap: 16px;
+    color: var(--color-text);
+    align-items: center;
+    justify-content: flex-start;
+    transition: all .5s ease;
+}
+
+.personal-information-item i {
+    font-size: 20px;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+.personal-information-item span {
+    width: max-content;
+    height: max-content;
+    font-family: var(--font-text);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+
+
+/* === Personal Summary === */
+.summary {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: max-content;
+    gap: 32px;
+    cursor: default;
+    transition: all .5s ease;
+}
+
+.greeting-text {
+    width: 100%;
+    height: max-content;
+    font-family: var(--font-title);
+    font-size: 56px;
+    text-decoration: underline;
+    color: var(--color-primary);
+    transition: all .5s ease;
+}
+
+.summary-text {
+    width: 100%;
+    height: max-content;
+    font-family: var(--font-text);
+    font-size: 20px;
+    text-align: justify;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+
+.summary .corner.top {
+    font-size: 32px;
+    top: -20px;
+    left: -36px;
+}
+.summary .corner.bottom {
+    font-size: 32px;
+    bottom: -16px;
+    right: 0;
+}
+
+
+
+/* === Section Education - Experience === */
+section#education-experience {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.section-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 calc(30% - 36px);
+    width: max-content;
+    max-width: 480px;
+    height: max-content;
+    gap: 36px;
+    transition: all .5s ease;
+}
+.section-container#certificate-container {
+    flex: 1 1 25%;
+}
+
+.section-title {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: max-content;
+    color: var(--color-primary);
+    align-items: center;
+    justify-content: space-between;
+    cursor: default;
+    transition: all .5s ease;
+}
+.section-title span {
+    font-family: var(--font-text);
+    font-size: 32px;
+    font-weight: 800;
+    text-decoration: underline;
+    transition: all .5s ease;
+}
+.section-title i {
+    font-size: 32px;
+    transition: all .5s ease;
+}
+
+.education,
+.career,
+.certificates {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: max-content;
+    gap: 32px;
+    transition: all .5s ease;
+}
+
+.education-detail,
+.work-detail,
+.certificate-detail {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: max-content;
+    gap: 16px;
+    transition: all .5s ease;
+    cursor: default;
+}
+
+.education-time,
+.working-time,
+.certificate-time {
+    width: 100%;
+    height: max-content;
+    font-family: var(--font-text);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    color: var(--color-accent);
+    transition: all .5s ease;
+}
+
+.education-content,
+.work-content,
+.certificate-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: max-content;
+    transition: all .5s ease;
+}
+
+.education-position,
+.work-position,
+.certificate-name {
+    width: 100%;
+    height: max-content;
+    margin-bottom: 8px;
+    font-family: var(--font-text);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+
+.education-school,
+.work-company {
+    width: 100%;
+    height: max-content;
+    font-family: var(--font-text);
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+
+.education-description,
+.work-description {
+    width: 100%;
+    height: max-content;
+    font-family: var(--font-text);
+    font-size: 0px;
+    font-weight: 400;
+    text-align: justify;
+    color: var(--color-text);
+    transition: all .4s ease;
+    opacity: 0;
+}
+
+.education-detail:hover .education-content,
+.work-detail:hover .work-content {
+    padding: 0 0 2px 8px;
+    border-left: 4px solid var(--color-accent);
+}
+
+.education-detail:hover .education-description,
+.work-detail:hover .work-description {
+    margin-top: 16px;
+    font-size: 20px;
+    opacity: 1;
+}
+
+.certificate-score {
+    width: 100%;
+    height: max-content;
+    font-family: var(--font-text);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 22px;
+    color: var(--color-text);
+    transition: all .5s ease;
+}
+
+
+
+
+
+
+/* === Media Query: Desktop (1025px - 1439px) === */
+@media (min-width: 1025px) and (max-width: 1439px) {
+    /* === Section === */
+    section {
+        padding: 72px;
+        gap: 48px;
+    }
+    
+    /* === Section Education - Experience === */
+    .section-container {
+        flex: 1 1 calc(50% - 48px);
+    }
+
+    .section-container#education-container {
+        order: 1;
+    }
+    .section-container#experience-container{
+        order: 3;
+    }
+    .section-container#certificate-container {
+        order: 2;
+        flex: 1 1 33%;
+    }
+}
+
+/* === Media Query: Tablet (768px - 1024px) === */
+@media (min-width: 768px) and (max-width: 1024px) {
+    /* === Personal Summary === */
+    .summary {
+        width: 50%;
+        gap: 24px;
+    }
+
+    .greeting-text {
+        font-size: 48px;
+        line-height: 48px;
+    }
+
+    .summary-text {
+        width: 100%;
+        font-size: 18px;
+    }
+
+
+    /* === Section === */
+    section {
+        padding: 48px;
+        gap: 48px;
+    }
+
+    /* === Section Education - Experience === */
+    .section-container {
+        flex: 1 1 calc(50% - 48px);
+        max-width: 420px;
+    }
+
+    .section-container#education-container {
+        order: 1;
+    }
+    .section-container#experience-container{
+        order: 3;
+    }
+    .section-container#certificate-container {
+        order: 2;
+        flex: 1 1 25%;
+    }
+
+    .section-title span {
+        font-size: 28px;
+    }
+    .section-title i {
+        font-size: 28px;
+    }
+
+    .education,
+    .career,
+    .certificates {
+        gap: 28px;
+    }
+
+    .education-detail,
+    .work-detail,
+    .certificate-detail {
+        gap: 16px;
+    }
+
+    .education-time,
+    .working-time,
+    .certificate-time {
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 22px;
+    }
+
+    .education-position,
+    .work-position,
+    .certificate-name {
+        margin-bottom: 6px;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .education-school,
+    .work-company {
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+    .education-detail:hover .education-content,
+    .work-detail:hover .work-content {
+        padding: 0 0 8px 0;
+        border-left: none;
+        border-bottom: 4px solid var(--color-border);
+    }
+
+    .education-detail:hover .education-description,
+    .work-detail:hover .work-description {
+        margin-top: 12px;
+        font-size: 16px;
+        opacity: 1;
+    }
+
+    .certificate-score {
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+}
+
+/* === Media Query: Mobile (max-width: 767px) === */
+@media (max-width: 767px) {
+    /* === Personal Summary === */
+    section#introduction {
+        flex-wrap: wrap;
+        gap: 48px;
+        align-items: flex-start;
+        justify-content: center;
+    }
+    
+    .summary {
+        width: 100%;
+        max-width: 420px;
+        gap: 32px;
+    }
+
+    .greeting-text {
+        font-size: 52px;
+        line-height: 52px;
+    }
+
+    .summary-text {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .summary .corner.top {
+        font-size: 24px;
+        top: -20px;
+        left: -20px;
+    }
+    .summary .corner.bottom {
+        font-size: 24px;
+        bottom: -4px;
+        right: 0;
+    }
+
+    /* === Personal Tag === */
+    .personal-tag {
+        width: 420px;
+        padding: 24px;
+    }
+
+    .personal-name {
+        margin-top: 18px;
+        font-size: 28px;
+    }
+
+    .personal-information-item i {
+        font-size: 22px;
+    }
+    .personal-information-item span {
+        font-size: 20px;
+    }
+
+
+    /* === Section === */
+    section {
+        padding: 32px;
+        gap: 36px;
+    }
+
+    /* === Section Education - Experience === */
+    section#education-experience {
+        justify-content: center;
+    }
+    .section-container {
+        flex: 1 1 100%;
+        max-width: 420px;
+        gap: 28px;
+    }
+    .section-container#certificate-container {
+        flex: 1 1 100%;
+    }
+
+    .section-title span {
+        font-size: 28px;
+    }
+    .section-title i {
+        font-size: 28px;
+    }
+
+    .education,
+    .career,
+    .certificates {
+        gap: 24px;
+    }
+
+    .education-detail,
+    .work-detail,
+    .certificate-detail {
+        gap: 16px;
+    }
+
+    .education-time,
+    .working-time,
+    .certificate-time {
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 22px;
+    }
+
+    .education-position,
+    .work-position,
+    .certificate-name {
+        margin-bottom: 6px;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .education-school,
+    .work-company {
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+    .education-detail:hover .education-content,
+    .work-detail:hover .work-content {
+        padding: 0 0 8px 0;
+        border-left: none;
+        border-bottom: 4px solid var(--color-border);
+    }
+
+    .education-detail:hover .education-description,
+    .work-detail:hover .work-description {
+        margin-top: 8px;
+        font-size: 16px;
+        opacity: 1;
+    }
+
+    .certificate-score {
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+}

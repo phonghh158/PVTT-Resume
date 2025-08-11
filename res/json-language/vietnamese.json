@@ -1,0 +1,63 @@
+{
+    "information": {
+        "name": "Phạm Vũ Thảo Trang",
+        "birth": "2003",
+        "address": "TP. Hồ Chí Minh, Việt Nam"
+    },
+    "cover_page": {
+        "click_here": "click here",
+        "download_cv": "Download My CV"
+    },
+    "introduction": {
+        "greeting": "Xin chào!",
+        "summary": "Mình là Thảo Trang, sinh viên ngành Hàn Quốc học, chuyên ngành Văn hóa - Xã hội tại Trường Đại học Khoa học Xã hội và Nhân văn – Đại học Quốc Gia Thành phố Hồ Chí Minh. Mình yêu chữ nghĩa, thích viết lách và đam mê khám phá những điều nhỏ bé trong đời sống thường nhật. Với nền tảng ngôn ngữ và góc nhìn văn hóa, mình mong muốn lan tỏa cảm hứng và đóng góp giá trị qua từng câu chữ và trải nghiệm."
+    },
+    "education": {
+        "title": "HỌC VẤN",
+        "list": [
+            {
+                "time": "2018 - 2021",
+                "position": "Học sinh - Chuyên Ngữ văn",
+                "school": "Trường THPT Chuyên Quang Trung",
+                "description": "Mình yêu Văn học, thích con chữ - đó là lý do mà mình chọn Chuyên Ngữ văn. Ba năm học ở lớp Chuyên Ngữ văn giúp mình trau dồi khả năng cảm thụ văn học và phát triển năng lực ngôn ngữ - ấy là bước khởi đầu cho hành trình chinh phục ước mơ của mình trong tương lai."
+            },
+            {
+                "time": "2021 - Hiện nay",
+                "position": "Sinh viên - Ngành Hàn Quốc học",
+                "school": "Đại học Khoa học Xã hội và Nhân văn - Đại học Quốc gia Thành phố Hồ Chí Minh",
+                "description": "Những năm đại học đã mang đến cho mình cơ hội được học, được đọc, được đào sâu hơn về đất nước, văn hóa và con người Hàn Quốc. Qua từng trang sách và trải nghiệm học thuật, mình nhận ra rằng văn hóa không chỉ là kiến thức, mà là sự sống động trong từng hành vi, lời nói và cảm xúc của con người."
+            }
+        ]
+    },
+    "experience": {
+        "title": "KINH NGHIỆM",
+        "list": [
+            {
+                "time": "03/2025 - 06/2025",
+                "position": "Thực tập sinh Truyền thông",
+                "company": "Công ty TNHH HANITA EDUCATION",
+                "description": "Trong quá trình thực tập đã được thực hiện nhiều chiến dịch truyền thông cho các sự kiện của công ty. Công việc này cho mình cơ hội được tiếp xúc với môi trường làm việc chuyên nghiệp, đồng thời học thêm nhiều kỹ năng sống như cách giao tiếp, sắp xếp thời gian, phối hợp công việc với đồng nghiệp,..."
+            }
+        ]
+    },
+    "certificate": {
+        "title": "CHỨNG CHỈ",
+        "list": [
+            {
+                "time": "2023",
+                "name": "Microsoft Office Specialist (MOS)",
+                "score": "Score: 900+"
+            },
+            {
+                "time": "2025",
+                "name": "Test of Proficiency in Korean (TOPIK)",
+                "score": "Level: 5"
+            }
+        ]
+    },
+    "menu": {
+        "cover_page": "Trang bìa",
+        "introduction": "Giới thiệu",
+        "education_experience": "Học vấn - Kinh nghiệm"
+    }
+}

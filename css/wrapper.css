@@ -5,7 +5,7 @@
     flex-direction: column;
     width: 100%;
     height: max-content;
-    min-height: 100%;
+    min-height: 100vh;
     overflow-y: auto;
 
     /* Ẩn scrollbar cho các trình duyệt phổ biến */
@@ -65,6 +65,7 @@
     height: max-content;
     gap: 16px;
     border-radius: 4px;
+    background: transparent;
     align-items: flex-end;
     justify-content: flex-start;
     opacity: 0;
@@ -640,7 +641,7 @@
 }
 
 /* === Mobile === */
-@media (max-width: 767px) {
+@media (min-width: 480px) and (max-width: 767px) {
     .wrapper .wrapper-corner.top-right {
         font-size: 24px;
         top: 16px;
@@ -849,4 +850,212 @@
     }
 }
 
+/* === Media Query: Small Mobile (max-width: 479px) === */
+@media (max-width: 479px) {
+    .wrapper .wrapper-corner.top-right {
+        font-size: 24px;
+        top: 16px;
+        right: 16px;
+    }
+    .wrapper .wrapper-corner.bottom-left {
+        font-size: 24px;
+        bottom: 16px;
+        left: 16px;
+    }
 
+    /* === Wrapper Navigation Bar === */
+    .wrapper-navbar.active {
+        bottom: 32px;
+        gap: 8px;
+    }
+
+    .wrapper-navbar .corner.top-left,
+    .wrapper-navbar .corner.bottom-left {
+        font-size: 28px;
+        top: -12px;
+        left: -12px;
+    }
+    .wrapper-navbar .corner.bottom-right,
+    .wrapper-navbar .corner.top-right {
+        font-size: 24px;
+        bottom: -10px;
+        right: -10px;
+    }
+
+    .wrapper-navbar ul {
+        height: 48px;
+        padding: 8px 16px;
+        gap: 16px;
+    }
+
+    .menu-link {
+        height: 32px;
+        gap: 8px;
+    }
+    .menu-icon .ic-reg {
+        font-size: 16px;
+        color: var(--color-text);
+    }
+
+    .menu-name {
+        font-size: 0px;
+    }
+
+    .menu-link:hover .menu-icon .ic-sol {
+        font-size: 16px;
+    }
+
+    .menu-link.active {
+        padding: 16px;
+        gap: 8px;
+    }
+    .menu-link.active .menu-icon .ic-sol {
+        color: var(--color-accent);
+        font-size: 16px;
+    }
+    .menu-link.active .menu-name {
+        font-size: 14px;
+        color: var(--color-accent);
+    }
+
+
+    /* === Settings === */
+    .setting {
+        bottom: 88px;
+        right: 32px;
+        width: 48px;
+        height: 48px;
+        min-height: 48px;
+    }
+    
+    .setting.hidden {
+        bottom: -32px;
+        right: -32px;
+        opacity: 0;
+    }
+
+    .setting.active {
+        height: calc(48px + 3 * 36px + 2 * 8px + 2 * 6px + 8px);
+        gap: 8px;
+    }
+
+    .option-button {
+        width: 48px;
+        height: 48px;
+        background: rgb(from var(--color-surface) r g b / .88);
+    }
+    .option-button i {
+        width: 28px;
+        height: 32px;
+        font-size: 18px;
+    }
+
+    .setting.active .option-button {
+        background: var(--color-surface);
+    }
+
+    .option-list {
+        width: 48px;
+        height: 0px;
+        gap: 8px;
+    }
+    .setting.active .option-list {
+        height: calc(3 * 36px + 2 * 8px + 2 * 6px);
+        padding: 6px;
+    }
+
+    .option-list .option {
+        gap: 0px;
+    }
+    .setting.active .option-list .option.active {
+        gap: 4px;
+    }
+    .setting.active .option-list .option {
+        width: 32px;
+        height: 36px;
+    }
+    .setting.active .option-list .option.active {
+        width: 36px;
+        height: 36px;
+    }
+    .setting.active .option-list .option:hover {
+        gap: 4px;
+    }
+
+    .setting.active .option-list .option .option-name {
+        font-size: 0px;
+        line-height: 0px;
+        opacity: 1;
+    }
+    .setting.active .option-list .option:hover .option-name {
+        font-size: 10px;
+        line-height: 10px;
+    }
+    .setting.active .option-list .option.active .option-name {
+        font-size: 12px;
+        line-height: 12px;
+    }
+
+    .setting.active .option-list .option .option-icon {
+        font-size: 16px;
+    }
+    .setting.active .option-list .option .option-image {
+        width: 18px;
+        height: 12px;
+    }
+
+    
+    /* === Open Menu Button === */
+    .open-menu-button {
+        bottom: 32px;
+        left: calc(100% - 32px - 48px);
+        transform: none;
+        width: 48px;
+        height: 48px;
+        gap: 0;
+        border-radius: 4px;
+        border: var(--color-border);
+        background: rgb(from var(--color-surface) r g b / .88);
+        box-shadow: 0 2px 4px rgb(from var(--color-accent) r g b /.5);
+        opacity: 1;
+        cursor: pointer;
+        z-index: 997;
+    }
+
+    .open-menu-button i {
+        color: var(--color-text);
+    }
+    .open-menu-button:hover i {
+        color: var(--color-accent);
+    }
+
+    .open-menu-button .bx-caret-down {
+        font-size: 0px;
+    }
+    .open-menu-button .bx-menu {
+        font-size: 18px;
+    }
+    .open-menu-button .bx-x {
+        font-size: 0px;
+    }
+
+    .wrapper-navbar.active ~ .open-menu-button {
+        transform: none;
+        left: 32px;
+        background: var(--color-surface);
+    }
+    .wrapper-navbar.active ~ .setting {
+        bottom: 32px;
+        background: var(--color-surface);
+    }
+
+    .wrapper-navbar.active ~ .open-menu-button .bx-caret-down {
+        font-size: 0px;
+    }
+    .wrapper-navbar.active ~ .open-menu-button .bx-menu {
+        font-size: 0px;
+    }
+    .wrapper-navbar.active ~ .open-menu-button .bx-x {
+        font-size: 18px;
+    }
+}

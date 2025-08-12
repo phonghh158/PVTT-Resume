@@ -255,3 +255,73 @@
         height: 108px;
     }
 }
+
+@media (max-width: 479px) {
+    /* === Opening Page === */
+    .cover-page {
+        max-width: 479px;
+    }
+
+    .frame-corner.bottom-right {
+        flex-direction: column;
+        gap: 8px;
+        align-items: flex-end;
+    }
+
+    .frame-corner.top-right,
+    .frame-corner.bottom-left {
+        gap: 12px;
+        font-size: 16px;
+    }
+
+    .frame-corner.top-left {
+        top: 24px;
+        left: 24px;
+    }
+    .frame-corner.top-right {
+        top: 24px;
+        right: 24px;
+    }
+    .frame-corner.bottom-left {
+        bottom: 24px;
+        left: 24px;
+    }
+    .frame-corner.bottom-right {
+        bottom: 24px;
+        right: 24px;
+    }
+
+    .frame .contact-item {
+        font-size: 16px;
+    } 
+
+    .frame .frame-name {
+        font-size: 20px;
+    }
+
+    .cover-page .resume-title {
+        font-size: 72px;
+    }
+
+    .download-button {
+        padding: 10px 14px;
+        gap: 10px;
+        font-size: 16px;
+    }
+
+    .click-arrow {
+        bottom: calc(50% + 48px);
+        left: calc(50% - 4px);
+    }
+
+    .click-arrow span {
+        right: -52px;
+        top: -12px;
+        font-size: 20px;
+    }
+
+    .click-arrow img {
+        width: 72px;
+        height: 72px;
+    }
+}

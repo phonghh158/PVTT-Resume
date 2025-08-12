@@ -856,16 +856,20 @@
         font-size: 24px;
         top: 16px;
         right: 16px;
+        display: none;
     }
     .wrapper .wrapper-corner.bottom-left {
         font-size: 24px;
         bottom: 16px;
         left: 16px;
+        display: none;
     }
 
     /* === Wrapper Navigation Bar === */
     .wrapper-navbar.active {
-        bottom: 32px;
+        transform: none;
+        left: 24px;
+        bottom: 24px;
         gap: 8px;
     }
 
@@ -921,8 +925,8 @@
 
     /* === Settings === */
     .setting {
-        bottom: 88px;
-        right: 32px;
+        bottom: 80px;
+        right: 24px;
         width: 48px;
         height: 48px;
         min-height: 48px;
@@ -1007,8 +1011,8 @@
     
     /* === Open Menu Button === */
     .open-menu-button {
-        bottom: 32px;
-        left: calc(100% - 32px - 48px);
+        bottom: 24px;
+        left: calc(100% - 24px - 48px);
         transform: none;
         width: 48px;
         height: 48px;
@@ -1041,13 +1045,12 @@
 
     .wrapper-navbar.active ~ .open-menu-button {
         transform: none;
-        left: 32px;
         background: var(--color-surface);
     }
-    .wrapper-navbar.active ~ .setting {
-        bottom: 32px;
+    /* .wrapper-navbar.active ~ .setting {
+        bottom: 144px;
         background: var(--color-surface);
-    }
+    } */
 
     .wrapper-navbar.active ~ .open-menu-button .bx-caret-down {
         font-size: 0px;

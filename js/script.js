@@ -232,18 +232,3 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-
-function updateScreenInfo() {
-    const w = window.innerWidth;
-    const h = window.innerHeight;
-    const r = (w / h).toFixed(2);
-
-    document.getElementById('screen-info').innerText = `wxh: ${w}x${h}\nr: ${r}`;
-
-    console.log(`Width: ${w}px, Height: ${h}px, Ratio: ${r}`);
-            
-    return { w, h, r };
-}
-
-updateScreenInfo();
-window.addEventListener('resize', updateScreenInfo);
